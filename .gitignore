@@ -1,0 +1,13 @@
+node_modules/
+out/
+.remotion/
+*.log
+
+# Mídia externa/gerada — não versionar (binário grande, e a trilha/voz
+# pode ter licença de terceiros que não deve ir pro repo público)
+public/
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.aac
